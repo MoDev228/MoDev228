@@ -203,7 +203,11 @@ const MoDev = {
 <h2 align="left">GitHub Activity</h2>
 
 <p align="center">
-<img src="https://github-readme-activity-graph-nine-ebon.vercel.app/graph?username=Modev228&bg_color=0d1117&color=58a6ff&line=1f6feb&point=58a6ff&area=true&area_color=0f2744&hide_border=true&border_radius=10" width="95%" alt="Activity Graph" />
+  <img
+    src="https://github-readme-activity-graph-nine-ebon.vercel.app/graph?username=MoDev228&bg_color=0d1117&color=c9d1d9&title_color=58a6ff&line=58a6ff&point=ffffff&area=true&area_color=1f6feb&hide_border=true&radius=8"
+    width="100%"
+    alt="GitHub Contribution Activity Graph"
+  />
 </p>
 
 
